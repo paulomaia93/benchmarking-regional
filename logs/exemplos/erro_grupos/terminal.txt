@@ -1,0 +1,2 @@
+Erro: 403
+{"error":{"code":"PowerBINotAuthorizedException","message":"Acesso negado ao workspace demonstrativo."}}

@@ -1,0 +1,1332 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "DT_Recebimento": "2026-01-02T00:00:00",
+                            "Valor_Recebido": 371.4,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 12,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-02T00:00:00",
+                            "Valor_Recebido": 243.36,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 13,
+                            "Status": "Parcial",
+                            "UF": "CE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-02T00:00:00",
+                            "Valor_Recebido": 439.8,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 14,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-02T00:00:00",
+                            "Valor_Recebido": 464.25,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 15,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-05T00:00:00",
+                            "Valor_Recebido": 299.07,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 16,
+                            "Status": "Parcial",
+                            "UF": "CE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-05T00:00:00",
+                            "Valor_Recebido": 532.65,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 17,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-05T00:00:00",
+                            "Valor_Recebido": 557.1,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 18,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-05T00:00:00",
+                            "Valor_Recebido": 354.78,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 19,
+                            "Status": "Parcial",
+                            "UF": "CE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-06T00:00:00",
+                            "Valor_Recebido": 625.5,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 20,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-06T00:00:00",
+                            "Valor_Recebido": 649.95,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 21,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-06T00:00:00",
+                            "Valor_Recebido": 410.49,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 22,
+                            "Status": "Parcial",
+                            "UF": "CE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-06T00:00:00",
+                            "Valor_Recebido": 718.35,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 23,
+                            "Status": "Recebida",
+                            "UF": "CE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-03T00:00:00",
+                            "Valor_Recebido": 450.1,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 14,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-03T00:00:00",
+                            "Valor_Recebido": 291.3,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 15,
+                            "Status": "Parcial",
+                            "UF": "SP",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-03T00:00:00",
+                            "Valor_Recebido": 520.9,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 16,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-03T00:00:00",
+                            "Valor_Recebido": 546.55,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 17,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-06T00:00:00",
+                            "Valor_Recebido": 349.17,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 18,
+                            "Status": "Parcial",
+                            "UF": "SP",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-06T00:00:00",
+                            "Valor_Recebido": 617.35,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 19,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-06T00:00:00",
+                            "Valor_Recebido": 643.0,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 20,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-06T00:00:00",
+                            "Valor_Recebido": 407.04,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 21,
+                            "Status": "Parcial",
+                            "UF": "SP",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-07T00:00:00",
+                            "Valor_Recebido": 713.8,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 22,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-07T00:00:00",
+                            "Valor_Recebido": 739.45,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 23,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-07T00:00:00",
+                            "Valor_Recebido": 464.91,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 24,
+                            "Status": "Parcial",
+                            "UF": "SP",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-07T00:00:00",
+                            "Valor_Recebido": 810.25,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 25,
+                            "Status": "Recebida",
+                            "UF": "SP",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-04T00:00:00",
+                            "Valor_Recebido": 533.6,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 16,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-04T00:00:00",
+                            "Valor_Recebido": 342.12,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 17,
+                            "Status": "Parcial",
+                            "UF": "MG",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-04T00:00:00",
+                            "Valor_Recebido": 606.8,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 18,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-04T00:00:00",
+                            "Valor_Recebido": 633.65,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 19,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-07T00:00:00",
+                            "Valor_Recebido": 402.15,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 20,
+                            "Status": "Parcial",
+                            "UF": "MG",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-07T00:00:00",
+                            "Valor_Recebido": 706.85,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 21,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-07T00:00:00",
+                            "Valor_Recebido": 733.7,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 22,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-07T00:00:00",
+                            "Valor_Recebido": 462.18,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 23,
+                            "Status": "Parcial",
+                            "UF": "MG",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-08T00:00:00",
+                            "Valor_Recebido": 806.9,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 24,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-08T00:00:00",
+                            "Valor_Recebido": 833.75,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 25,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-08T00:00:00",
+                            "Valor_Recebido": 522.21,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 26,
+                            "Status": "Parcial",
+                            "UF": "MG",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-08T00:00:00",
+                            "Valor_Recebido": 906.95,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 27,
+                            "Status": "Recebida",
+                            "UF": "MG",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-05T00:00:00",
+                            "Valor_Recebido": 621.9,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 18,
+                            "Status": "Recebida",
+                            "UF": "PR",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-05T00:00:00",
+                            "Valor_Recebido": 395.82,
+                            "Tipo_Pessoa": null,
+                            "Quant_Fatura": 19,
+                            "Status": "Parcial",
+                            "UF": null,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-05T00:00:00",
+                            "Valor_Recebido": 697.5,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 20,
+                            "Status": "Recebida",
+                            "UF": "PR",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-05T00:00:00",
+                            "Valor_Recebido": 725.55,
+                            "Tipo_Pessoa": null,
+                            "Quant_Fatura": 21,
+                            "Status": "Recebida",
+                            "UF": null,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-08T00:00:00",
+                            "Valor_Recebido": 458.01,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 22,
+                            "Status": "Parcial",
+                            "UF": "PR",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-08T00:00:00",
+                            "Valor_Recebido": 801.15,
+                            "Tipo_Pessoa": null,
+                            "Quant_Fatura": 23,
+                            "Status": "Recebida",
+                            "UF": null,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-08T00:00:00",
+                            "Valor_Recebido": 829.2,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 24,
+                            "Status": "Recebida",
+                            "UF": "PR",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-08T00:00:00",
+                            "Valor_Recebido": 520.2,
+                            "Tipo_Pessoa": null,
+                            "Quant_Fatura": 25,
+                            "Status": "Parcial",
+                            "UF": null,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-09T00:00:00",
+                            "Valor_Recebido": 904.8,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 26,
+                            "Status": "Recebida",
+                            "UF": "PR",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-09T00:00:00",
+                            "Valor_Recebido": 932.85,
+                            "Tipo_Pessoa": null,
+                            "Quant_Fatura": 27,
+                            "Status": "Recebida",
+                            "UF": null,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-09T00:00:00",
+                            "Valor_Recebido": 582.39,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 28,
+                            "Status": "Parcial",
+                            "UF": "PR",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-09T00:00:00",
+                            "Valor_Recebido": 1008.45,
+                            "Tipo_Pessoa": null,
+                            "Quant_Fatura": 29,
+                            "Status": "Recebida",
+                            "UF": null,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-06T00:00:00",
+                            "Valor_Recebido": 715.0,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 20,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-06T00:00:00",
+                            "Valor_Recebido": 452.4,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 21,
+                            "Status": "Parcial",
+                            "UF": "BA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-06T00:00:00",
+                            "Valor_Recebido": 793.0,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 22,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-06T00:00:00",
+                            "Valor_Recebido": 822.25,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 23,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-09T00:00:00",
+                            "Valor_Recebido": 516.75,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 24,
+                            "Status": "Parcial",
+                            "UF": "BA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-09T00:00:00",
+                            "Valor_Recebido": 900.25,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 25,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-09T00:00:00",
+                            "Valor_Recebido": 929.5,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 26,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-09T00:00:00",
+                            "Valor_Recebido": 581.1,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 27,
+                            "Status": "Parcial",
+                            "UF": "BA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-10T00:00:00",
+                            "Valor_Recebido": 1007.5,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 28,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-10T00:00:00",
+                            "Valor_Recebido": 1036.75,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 29,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-10T00:00:00",
+                            "Valor_Recebido": 645.45,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 30,
+                            "Status": "Parcial",
+                            "UF": "BA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-10T00:00:00",
+                            "Valor_Recebido": 1114.75,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 31,
+                            "Status": "Recebida",
+                            "UF": "BA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-07T00:00:00",
+                            "Valor_Recebido": 812.9,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 22,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-07T00:00:00",
+                            "Valor_Recebido": 511.86,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 23,
+                            "Status": "Parcial",
+                            "UF": "RS",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-07T00:00:00",
+                            "Valor_Recebido": 893.3,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 24,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-07T00:00:00",
+                            "Valor_Recebido": 923.75,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 25,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-10T00:00:00",
+                            "Valor_Recebido": 578.37,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 26,
+                            "Status": "Parcial",
+                            "UF": "RS",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-10T00:00:00",
+                            "Valor_Recebido": 1004.15,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 27,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-10T00:00:00",
+                            "Valor_Recebido": 1034.6,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 28,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-10T00:00:00",
+                            "Valor_Recebido": 644.88,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 29,
+                            "Status": "Parcial",
+                            "UF": "RS",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-11T00:00:00",
+                            "Valor_Recebido": 1115.0,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 30,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-11T00:00:00",
+                            "Valor_Recebido": 1145.45,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 31,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-11T00:00:00",
+                            "Valor_Recebido": 711.39,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 32,
+                            "Status": "Parcial",
+                            "UF": "RS",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-11T00:00:00",
+                            "Valor_Recebido": 1225.85,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 33,
+                            "Status": "Recebida",
+                            "UF": "RS",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-08T00:00:00",
+                            "Valor_Recebido": 915.6,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 24,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-08T00:00:00",
+                            "Valor_Recebido": 574.2,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 25,
+                            "Status": "Parcial",
+                            "UF": "PE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-08T00:00:00",
+                            "Valor_Recebido": 998.4,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 26,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-08T00:00:00",
+                            "Valor_Recebido": 1030.05,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 27,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-11T00:00:00",
+                            "Valor_Recebido": 642.87,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 28,
+                            "Status": "Parcial",
+                            "UF": "PE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-11T00:00:00",
+                            "Valor_Recebido": 1112.85,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 29,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-11T00:00:00",
+                            "Valor_Recebido": 1144.5,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 30,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-11T00:00:00",
+                            "Valor_Recebido": 711.54,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 31,
+                            "Status": "Parcial",
+                            "UF": "PE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-12T00:00:00",
+                            "Valor_Recebido": 1227.3,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 32,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-12T00:00:00",
+                            "Valor_Recebido": 1258.95,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 33,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-12T00:00:00",
+                            "Valor_Recebido": 780.21,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 34,
+                            "Status": "Parcial",
+                            "UF": "PE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-12T00:00:00",
+                            "Valor_Recebido": 1341.75,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 35,
+                            "Status": "Recebida",
+                            "UF": "PE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-09T00:00:00",
+                            "Valor_Recebido": 1023.1,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 26,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-09T00:00:00",
+                            "Valor_Recebido": 639.42,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 27,
+                            "Status": "Parcial",
+                            "UF": "GO",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-09T00:00:00",
+                            "Valor_Recebido": 1108.3,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 28,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-09T00:00:00",
+                            "Valor_Recebido": 1141.15,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 29,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-12T00:00:00",
+                            "Valor_Recebido": 710.25,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 30,
+                            "Status": "Parcial",
+                            "UF": "GO",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-12T00:00:00",
+                            "Valor_Recebido": 1226.35,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 31,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-12T00:00:00",
+                            "Valor_Recebido": 1259.2,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 32,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-12T00:00:00",
+                            "Valor_Recebido": 781.08,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 33,
+                            "Status": "Parcial",
+                            "UF": "GO",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-13T00:00:00",
+                            "Valor_Recebido": 1344.4,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 34,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-13T00:00:00",
+                            "Valor_Recebido": 1377.25,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 35,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-13T00:00:00",
+                            "Valor_Recebido": 851.91,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 36,
+                            "Status": "Parcial",
+                            "UF": "GO",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-13T00:00:00",
+                            "Valor_Recebido": 1462.45,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 37,
+                            "Status": "Recebida",
+                            "UF": "GO",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-10T00:00:00",
+                            "Valor_Recebido": 1135.4,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 28,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-10T00:00:00",
+                            "Valor_Recebido": 707.52,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 29,
+                            "Status": "Parcial",
+                            "UF": "SC",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-10T00:00:00",
+                            "Valor_Recebido": 1223.0,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 30,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-10T00:00:00",
+                            "Valor_Recebido": 1257.05,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 31,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-13T00:00:00",
+                            "Valor_Recebido": 780.51,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 32,
+                            "Status": "Parcial",
+                            "UF": "SC",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-13T00:00:00",
+                            "Valor_Recebido": 1344.65,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 33,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-13T00:00:00",
+                            "Valor_Recebido": 1378.7,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 34,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-13T00:00:00",
+                            "Valor_Recebido": 853.5,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 35,
+                            "Status": "Parcial",
+                            "UF": "SC",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-14T00:00:00",
+                            "Valor_Recebido": 1466.3,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 36,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-14T00:00:00",
+                            "Valor_Recebido": 1500.35,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 37,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-14T00:00:00",
+                            "Valor_Recebido": 926.49,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 38,
+                            "Status": "Parcial",
+                            "UF": "SC",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-14T00:00:00",
+                            "Valor_Recebido": 1587.95,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 39,
+                            "Status": "Recebida",
+                            "UF": "SC",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-11T00:00:00",
+                            "Valor_Recebido": 1252.5,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 30,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-11T00:00:00",
+                            "Valor_Recebido": 778.5,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 31,
+                            "Status": "Parcial",
+                            "UF": "RJ",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-11T00:00:00",
+                            "Valor_Recebido": 1342.5,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 32,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-11T00:00:00",
+                            "Valor_Recebido": 1377.75,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 33,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-14T00:00:00",
+                            "Valor_Recebido": 853.65,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 34,
+                            "Status": "Parcial",
+                            "UF": "RJ",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-14T00:00:00",
+                            "Valor_Recebido": 1467.75,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 35,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-14T00:00:00",
+                            "Valor_Recebido": 1503.0,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 36,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-14T00:00:00",
+                            "Valor_Recebido": 928.8,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 37,
+                            "Status": "Parcial",
+                            "UF": "RJ",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-15T00:00:00",
+                            "Valor_Recebido": 1593.0,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 38,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-15T00:00:00",
+                            "Valor_Recebido": 1628.25,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 39,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-15T00:00:00",
+                            "Valor_Recebido": 1003.95,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 40,
+                            "Status": "Parcial",
+                            "UF": "RJ",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-15T00:00:00",
+                            "Valor_Recebido": 1718.25,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 41,
+                            "Status": "Recebida",
+                            "UF": "RJ",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-12T00:00:00",
+                            "Valor_Recebido": 1374.4,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 32,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-01-12T00:00:00",
+                            "Valor_Recebido": 852.36,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 33,
+                            "Status": "Parcial",
+                            "UF": "PA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-12T00:00:00",
+                            "Valor_Recebido": 1466.8,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 34,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-02-12T00:00:00",
+                            "Valor_Recebido": 1503.25,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 35,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-15T00:00:00",
+                            "Valor_Recebido": 929.67,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 36,
+                            "Status": "Parcial",
+                            "UF": "PA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-03-15T00:00:00",
+                            "Valor_Recebido": 1595.65,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 37,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-15T00:00:00",
+                            "Valor_Recebido": 1632.1,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 38,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-04-15T00:00:00",
+                            "Valor_Recebido": 1006.98,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 39,
+                            "Status": "Parcial",
+                            "UF": "PA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-16T00:00:00",
+                            "Valor_Recebido": 1724.5,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 40,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-05-16T00:00:00",
+                            "Valor_Recebido": 1760.95,
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Quant_Fatura": 41,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-16T00:00:00",
+                            "Valor_Recebido": 1084.29,
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Quant_Fatura": 42,
+                            "Status": "Parcial",
+                            "UF": "PA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Recebimento": "2026-06-16T00:00:00",
+                            "Valor_Recebido": 1853.35,
+                            "Tipo_Pessoa": "Não informado",
+                            "Quant_Fatura": 43,
+                            "Status": "Recebida",
+                            "UF": "PA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,132 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-01-10T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1135.4,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa física",
+                            "FatRecebidas[Quant_Fatura]": 28,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 1,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-01-10T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 707.52,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "FatRecebidas[Quant_Fatura]": 29,
+                            "FatRecebidas[Status]": "Parcial",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 1,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-02-10T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1223.0,
+                            "FatRecebidas[Tipo_Pessoa]": "Não informado",
+                            "FatRecebidas[Quant_Fatura]": 30,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 3,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-02-10T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1257.05,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa física",
+                            "FatRecebidas[Quant_Fatura]": 31,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 3,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-03-13T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 780.51,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "FatRecebidas[Quant_Fatura]": 32,
+                            "FatRecebidas[Status]": "Parcial",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 5,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-03-13T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1344.65,
+                            "FatRecebidas[Tipo_Pessoa]": "Não informado",
+                            "FatRecebidas[Quant_Fatura]": 33,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 5,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-04-13T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1378.7,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa física",
+                            "FatRecebidas[Quant_Fatura]": 34,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 7,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-04-13T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 853.5,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "FatRecebidas[Quant_Fatura]": 35,
+                            "FatRecebidas[Status]": "Parcial",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 7,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-05-14T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1466.3,
+                            "FatRecebidas[Tipo_Pessoa]": "Não informado",
+                            "FatRecebidas[Quant_Fatura]": 36,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 9,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-05-14T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1500.35,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa física",
+                            "FatRecebidas[Quant_Fatura]": 37,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 9,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-06-14T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 926.49,
+                            "FatRecebidas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "FatRecebidas[Quant_Fatura]": 38,
+                            "FatRecebidas[Status]": "Parcial",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 11,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "FatRecebidas[DT_Recebimento]": "2026-06-14T00:00:00",
+                            "FatRecebidas[Valor_Recebido]": 1587.95,
+                            "FatRecebidas[Tipo_Pessoa]": "Não informado",
+                            "FatRecebidas[Quant_Fatura]": 39,
+                            "FatRecebidas[Status]": "Recebida",
+                            "FatRecebidas[UF]": "SC",
+                            "FatRecebidas[RowNumber]": 11,
+                            "FatRecebidas[ID_business]": "50000000-0000-4000-8000-000000000009"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

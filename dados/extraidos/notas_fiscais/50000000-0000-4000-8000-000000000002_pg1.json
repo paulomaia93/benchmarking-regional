@@ -1,0 +1,120 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "NF[DT_Emissao]": "2026-01-03T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa física",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 427.6,
+                            "NF[Quant_NF]": 14,
+                            "NF[RowNumber]": 1,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-01-03T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 461.22,
+                            "NF[Quant_NF]": 15,
+                            "NF[RowNumber]": 1,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-02-03T00:00:00",
+                            "NF[Tipo_Pessoa]": "Não informado",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 494.85,
+                            "NF[Quant_NF]": 16,
+                            "NF[RowNumber]": 3,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-02-03T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa física",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 519.22,
+                            "NF[Quant_NF]": 17,
+                            "NF[RowNumber]": 3,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-03-06T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 552.85,
+                            "NF[Quant_NF]": 18,
+                            "NF[RowNumber]": 5,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-03-06T00:00:00",
+                            "NF[Tipo_Pessoa]": "Não informado",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 586.48,
+                            "NF[Quant_NF]": 19,
+                            "NF[RowNumber]": 5,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-04-06T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa física",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 610.85,
+                            "NF[Quant_NF]": 20,
+                            "NF[RowNumber]": 7,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-04-06T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 644.48,
+                            "NF[Quant_NF]": 21,
+                            "NF[RowNumber]": 7,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-05-07T00:00:00",
+                            "NF[Tipo_Pessoa]": "Não informado",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 678.11,
+                            "NF[Quant_NF]": 22,
+                            "NF[RowNumber]": 9,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-05-07T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa física",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 702.48,
+                            "NF[Quant_NF]": 23,
+                            "NF[RowNumber]": 9,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-06-07T00:00:00",
+                            "NF[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 736.11,
+                            "NF[Quant_NF]": 24,
+                            "NF[RowNumber]": 11,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "NF[DT_Emissao]": "2026-06-07T00:00:00",
+                            "NF[Tipo_Pessoa]": "Não informado",
+                            "NF[UF]": "SP",
+                            "NF[Vlr_Liquido]": 769.74,
+                            "NF[Quant_NF]": 25,
+                            "NF[RowNumber]": 11,
+                            "NF[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

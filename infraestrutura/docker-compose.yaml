@@ -1,0 +1,17 @@
+# Orquestra a execução do serviço do projeto com Docker Compose.
+version: '3'
+
+services:
+  # Contêiner que executa o pipeline de benchmarking.
+  benchmark:
+    build:
+      # Usa a raiz do projeto como contexto e aponta para a receita da imagem.
+      context: ..
+      dockerfile: infraestrutura/dockerfile
+    # Compartilha a rede do host para permitir o acesso aos serviços configurados.
+    network_mode: "host"
+    # Configuração local somente leitura; dados e logs persistem no host.
+    volumes:
+      - ../configuracoes/.env:/app/configuracoes/.env:ro
+      - ../dados:/app/dados
+      - ../logs:/app/logs

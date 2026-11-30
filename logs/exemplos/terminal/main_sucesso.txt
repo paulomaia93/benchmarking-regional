@@ -1,0 +1,138 @@
+
+EXECUTANDO API PARA O BENCHMARKING 
+
+------------------------------------------------------------------------------------------------------------------------
+
+Carregando tabela 'faturas'...
+
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000001_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000002_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000003_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000004_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000005_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000006_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000007_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000008_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000009_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000010_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/faturas/50000000-0000-4000-8000-000000000011_pg1.json com: {'de': 1, 'para': 12}
+Ignorando conjunto Benchmarking: 33333333-3333-4333-8333-333333333333
+Arquivos JSON combinados e salvos em /app/dados/consolidados/faturas.json
+Linhas excluídas com sucesso.
+Total de linhas a serem enviadas: 132
+Lote 1 enviado com sucesso.
+Tabela 'faturas' carregada com sucesso!
+
+------------------------------------------------------------------------------------------------------------------------
+
+Carregando tabela 'contratos'...
+
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000001_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000002_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000003_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000004_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000005_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000006_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000007_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000008_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000009_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000010_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos/50000000-0000-4000-8000-000000000011_pg1.json com: {'de': 1, 'para': 12}
+Ignorando conjunto Benchmarking: 33333333-3333-4333-8333-333333333333
+Arquivos JSON combinados e salvos em /app/dados/consolidados/contratos.json
+Linhas excluídas com sucesso.
+Total de linhas a serem enviadas: 132
+Lote 1 enviado com sucesso.
+Tabela 'contratos' carregada com sucesso!
+
+------------------------------------------------------------------------------------------------------------------------
+
+Carregando tabela 'contratos_cancelados'...
+
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000001_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000002_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000003_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000004_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000005_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000006_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000007_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000008_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000009_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000010_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/contratos_cancelados/50000000-0000-4000-8000-000000000011_pg1.json com: {'de': 1, 'para': 12}
+Ignorando conjunto Benchmarking: 33333333-3333-4333-8333-333333333333
+Arquivos JSON combinados e salvos em /app/dados/consolidados/contratos_cancelados.json
+Linhas excluídas com sucesso.
+Total de linhas a serem enviadas: 132
+Lote 1 enviado com sucesso.
+Tabela 'contratos_cancelados' carregada com sucesso!
+
+------------------------------------------------------------------------------------------------------------------------
+
+Carregando tabela 'recebimentos_faturas'...
+
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000001_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000002_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000003_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000004_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000005_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000006_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000007_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000008_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000009_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000010_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/recebimentos_faturas/50000000-0000-4000-8000-000000000011_pg1.json com: {'de': 1, 'para': 12}
+Ignorando conjunto Benchmarking: 33333333-3333-4333-8333-333333333333
+Arquivos JSON combinados e salvos em /app/dados/consolidados/recebimentos_faturas.json
+Linhas excluídas com sucesso.
+Total de linhas a serem enviadas: 132
+Lote 1 enviado com sucesso.
+Tabela 'recebimentos_faturas' carregada com sucesso!
+
+------------------------------------------------------------------------------------------------------------------------
+
+Carregando tabela 'negociacoes_ganhas'...
+
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000001_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000002_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000003_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000004_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000005_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000006_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000007_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000008_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000009_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000010_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/negociacoes_ganhas/50000000-0000-4000-8000-000000000011_pg1.json com: {'de': 1, 'para': 12}
+Ignorando conjunto Benchmarking: 33333333-3333-4333-8333-333333333333
+Arquivos JSON combinados e salvos em /app/dados/consolidados/negociacoes_ganhas.json
+Linhas excluídas com sucesso.
+Total de linhas a serem enviadas: 132
+Lote 1 enviado com sucesso.
+Tabela 'negociacoes_ganhas' carregada com sucesso!
+
+------------------------------------------------------------------------------------------------------------------------
+
+Carregando tabela 'notas_fiscais'...
+
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000001_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000002_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000003_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000004_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000005_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000006_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000007_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000008_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000009_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000010_pg1.json com: {'de': 1, 'para': 12}
+Resultado salvo em: /app/dados/extraidos/notas_fiscais/50000000-0000-4000-8000-000000000011_pg1.json com: {'de': 1, 'para': 12}
+Ignorando conjunto Benchmarking: 33333333-3333-4333-8333-333333333333
+Arquivos JSON combinados e salvos em /app/dados/consolidados/notas_fiscais.json
+Linhas excluídas com sucesso.
+Total de linhas a serem enviadas: 132
+Lote 1 enviado com sucesso.
+Tabela 'notas_fiscais' carregada com sucesso!
+
+
+Tempo total de execução do script: 3.70 minutos
+

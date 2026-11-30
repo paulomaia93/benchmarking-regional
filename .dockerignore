@@ -1,0 +1,10 @@
+# Configuração, dados e logs de execução são montados em volumes, não embutidos na imagem.
+**/.env
+**/.env.*
+dados/
+logs/
+.git/
+**/__pycache__/
+**/*.py[cod]
+**/*.log
+**/.venv/

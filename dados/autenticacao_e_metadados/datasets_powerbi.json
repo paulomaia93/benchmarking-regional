@@ -1,0 +1,28 @@
+{
+    "rows": {
+        "@odata.context": "https://cluster-demo.example.invalid/v1.0/myorg/groups/22222222-2222-4222-8222-222222222222/$metadata#datasets",
+        "value": [
+            {
+                "id": "33333333-3333-4333-8333-333333333333",
+                "name": "Benchmarking Demonstrativo",
+                "webUrl": "https://app.powerbi.com/groups/22222222-2222-4222-8222-222222222222/datasets/33333333-3333-4333-8333-333333333333",
+                "addRowsAPIEnabled": true,
+                "configuredBy": "usuario.demo@example.invalid",
+                "isRefreshable": true,
+                "isEffectiveIdentityRequired": false,
+                "isEffectiveIdentityRolesRequired": false,
+                "isOnPremGatewayRequired": false,
+                "targetStorageMode": "Abf",
+                "createdDate": "2026-01-01T12:00:00.000",
+                "createReportEmbedURL": "https://app.powerbi.com/reportEmbed?config=eyJjbHVzdGVyVXJsIjoiaHR0cHM6Ly9jbHVzdGVyLWRlbW8uZXhhbXBsZS5pbnZhbGlkLyIsImVtYmVkRmVhdHVyZXMiOnsidXNhZ2VNZXRyaWNzVk5leHQiOnRydWV9fQ==",
+                "qnaEmbedURL": "https://app.powerbi.com/qnaEmbed?config=eyJjbHVzdGVyVXJsIjoiaHR0cHM6Ly9jbHVzdGVyLWRlbW8uZXhhbXBsZS5pbnZhbGlkLyIsImVtYmVkRmVhdHVyZXMiOnsidXNhZ2VNZXRyaWNzVk5leHQiOnRydWV9fQ==",
+                "upstreamDatasets": [],
+                "users": [],
+                "queryScaleOutSettings": {
+                    "autoSyncReadOnlyReplicas": true,
+                    "maxReadOnlyReplicas": 0
+                }
+            }
+        ]
+    }
+}

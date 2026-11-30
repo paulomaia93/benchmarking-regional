@@ -1,0 +1,168 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa física",
+                            "Base[Valor]": 812.9,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-01-07T00:00:00",
+                            "Base[Base]": "Contratos ativos",
+                            "Base[Mes_Base]": 73,
+                            "Base[Quant_Contrato]": 22,
+                            "Base[Motivo_Tipo]": "Ativação regular",
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 1,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Base[Valor]": 853.1,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-01-07T00:00:00",
+                            "Base[Base]": "Contratos em análise",
+                            "Base[Mes_Base]": 73,
+                            "Base[Quant_Contrato]": 23,
+                            "Base[Motivo_Tipo]": null,
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 1,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Não informado",
+                            "Base[Valor]": 893.3,
+                            "Base[Situacao]": "Inativo",
+                            "Base[DT_Ativacao]": "2026-02-07T00:00:00",
+                            "Base[Base]": "Contratos inativos",
+                            "Base[Mes_Base]": 74,
+                            "Base[Quant_Contrato]": 24,
+                            "Base[Motivo_Tipo]": "Revisão cadastral",
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 3,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa física",
+                            "Base[Valor]": 923.75,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-02-07T00:00:00",
+                            "Base[Base]": "Contratos ativos",
+                            "Base[Mes_Base]": 74,
+                            "Base[Quant_Contrato]": 25,
+                            "Base[Motivo_Tipo]": null,
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 3,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Base[Valor]": 963.95,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-03-10T00:00:00",
+                            "Base[Base]": "Contratos em análise",
+                            "Base[Mes_Base]": 75,
+                            "Base[Quant_Contrato]": 26,
+                            "Base[Motivo_Tipo]": "Reativação",
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 5,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Não informado",
+                            "Base[Valor]": 1004.15,
+                            "Base[Situacao]": "Inativo",
+                            "Base[DT_Ativacao]": "2026-03-10T00:00:00",
+                            "Base[Base]": "Contratos inativos",
+                            "Base[Mes_Base]": 75,
+                            "Base[Quant_Contrato]": 27,
+                            "Base[Motivo_Tipo]": null,
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 5,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa física",
+                            "Base[Valor]": 1034.6,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-04-10T00:00:00",
+                            "Base[Base]": "Contratos ativos",
+                            "Base[Mes_Base]": 76,
+                            "Base[Quant_Contrato]": 28,
+                            "Base[Motivo_Tipo]": "Ativação regular",
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 7,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Base[Valor]": 1074.8,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-04-10T00:00:00",
+                            "Base[Base]": "Contratos em análise",
+                            "Base[Mes_Base]": 76,
+                            "Base[Quant_Contrato]": 29,
+                            "Base[Motivo_Tipo]": null,
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 7,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Não informado",
+                            "Base[Valor]": 1115.0,
+                            "Base[Situacao]": "Inativo",
+                            "Base[DT_Ativacao]": "2026-05-11T00:00:00",
+                            "Base[Base]": "Contratos inativos",
+                            "Base[Mes_Base]": 77,
+                            "Base[Quant_Contrato]": 30,
+                            "Base[Motivo_Tipo]": "Revisão cadastral",
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 9,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa física",
+                            "Base[Valor]": 1145.45,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-05-11T00:00:00",
+                            "Base[Base]": "Contratos ativos",
+                            "Base[Mes_Base]": 77,
+                            "Base[Quant_Contrato]": 31,
+                            "Base[Motivo_Tipo]": null,
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 9,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Base[Valor]": 1185.65,
+                            "Base[Situacao]": "Ativo",
+                            "Base[DT_Ativacao]": "2026-06-11T00:00:00",
+                            "Base[Base]": "Contratos em análise",
+                            "Base[Mes_Base]": 78,
+                            "Base[Quant_Contrato]": 32,
+                            "Base[Motivo_Tipo]": "Reativação",
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 11,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Base[Tipo_Pessoa]": "Não informado",
+                            "Base[Valor]": 1225.85,
+                            "Base[Situacao]": "Inativo",
+                            "Base[DT_Ativacao]": "2026-06-11T00:00:00",
+                            "Base[Base]": "Contratos inativos",
+                            "Base[Mes_Base]": 78,
+                            "Base[Quant_Contrato]": 33,
+                            "Base[Motivo_Tipo]": null,
+                            "Base[UF]": "RS",
+                            "Base[RowNumber]": 11,
+                            "Base[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

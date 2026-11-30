@@ -1,0 +1,93 @@
+# MODELO DOCUMENTAL: todas as regras abaixo estão desativadas nesta versão demonstrativa.
+# São os padrões originais do projeto, com os caminhos atualizados para a estrutura atual.
+# Para uso local ou em servidor, remova apenas o "# " das linhas que contêm padrões de exclusão.
+# Ative as exclusões adequadas antes de preencher credenciais ou gerar dados/logs reais.
+# Descomentar regras não remove do Git arquivos já rastreados: mantenha a execução real
+# em uma cópia separada da versão pública e revise o conteúdo antes de qualquer commit.
+# Os padrões gerais podem citar ferramentas ou pastas que não existem nesta demonstração.
+
+# Byte-compiled / optimized / DLL files
+# __pycache__/
+# *.py[cod]
+# *$py.class
+
+# Distribuição
+# build/
+# dist/
+# *.egg-info/
+# .eggs/
+
+# Arquivos do pip
+# pip-log.txt
+# pip-delete-this-directory.txt
+
+# Ambientes virtuais
+# venv/
+# ENV/
+# env/
+# .venv/
+# .ENV/
+
+# Jupyter Notebook Checkpoints
+# .ipynb_checkpoints
+
+# Configurações do PyCharm/VSCode
+# .idea/
+# .vscode/
+
+# Arquivos do sistema operacional
+# .DS_Store
+# Thumbs.db
+
+# Arquivos de log
+# *.log
+
+# Arquivos de configuração e credenciais
+# *.env
+# .env.*
+
+# Arquivos do pytest
+# .pytest_cache/
+# .cache/
+
+# Banco de dados local
+# *.sqlite3
+
+# mypy
+# .mypy_cache/
+
+# Arquivos de cobertura de teste
+# .coverage
+# htmlcov/
+# .coverage.*
+# .cache
+
+# Arquivos de testes
+# .tox/
+# .nox/
+
+# Arquivos do Jupyter
+# *.ipynb
+
+# Arquivos do PyInstaller
+# *.spec
+
+# Arquivos do Poetry
+# poetry.lock
+
+# Arquivos do Pylint
+# pylint-report.txt
+
+# Exclusões específicas do projeto — revisar conforme a estrutura evoluir
+# /dados/autenticacao_e_metadados/
+# arquivos_excel/
+# teste*
+# /dados/consolidados/
+# /dados/extraidos/faturas/
+# /dados/extraidos/contratos/
+# /dados/extraidos/contratos_cancelados/
+# /dados/extraidos/recebimentos_faturas/
+# LTAtv/
+# LTCan/
+# /dados/extraidos/negociacoes_ganhas/
+# /dados/extraidos/notas_fiscais/

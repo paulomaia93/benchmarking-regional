@@ -1,0 +1,1332 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 371.4,
+                            "DT_Cancelamento": "2026-01-02T00:00:00",
+                            "Quant_Contrato": 12,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "CE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 405.6,
+                            "DT_Cancelamento": "2026-01-02T00:00:00",
+                            "Quant_Contrato": 13,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "CE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 439.8,
+                            "DT_Cancelamento": "2026-02-02T00:00:00",
+                            "Quant_Contrato": 14,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "CE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 464.25,
+                            "DT_Cancelamento": "2026-02-02T00:00:00",
+                            "Quant_Contrato": 15,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "CE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 498.45,
+                            "DT_Cancelamento": "2026-03-05T00:00:00",
+                            "Quant_Contrato": 16,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "CE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 532.65,
+                            "DT_Cancelamento": "2026-03-05T00:00:00",
+                            "Quant_Contrato": 17,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "CE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 557.1,
+                            "DT_Cancelamento": "2026-04-05T00:00:00",
+                            "Quant_Contrato": 18,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "CE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 591.3,
+                            "DT_Cancelamento": "2026-04-05T00:00:00",
+                            "Quant_Contrato": 19,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "CE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 625.5,
+                            "DT_Cancelamento": "2026-05-06T00:00:00",
+                            "Quant_Contrato": 20,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "CE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 649.95,
+                            "DT_Cancelamento": "2026-05-06T00:00:00",
+                            "Quant_Contrato": 21,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "CE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 684.15,
+                            "DT_Cancelamento": "2026-06-06T00:00:00",
+                            "Quant_Contrato": 22,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "CE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 718.35,
+                            "DT_Cancelamento": "2026-06-06T00:00:00",
+                            "Quant_Contrato": 23,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "CE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 450.1,
+                            "DT_Cancelamento": "2026-01-03T00:00:00",
+                            "Quant_Contrato": 14,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SP",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 485.5,
+                            "DT_Cancelamento": "2026-01-03T00:00:00",
+                            "Quant_Contrato": 15,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SP",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 520.9,
+                            "DT_Cancelamento": "2026-02-03T00:00:00",
+                            "Quant_Contrato": 16,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SP",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 546.55,
+                            "DT_Cancelamento": "2026-02-03T00:00:00",
+                            "Quant_Contrato": 17,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SP",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 581.95,
+                            "DT_Cancelamento": "2026-03-06T00:00:00",
+                            "Quant_Contrato": 18,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SP",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 617.35,
+                            "DT_Cancelamento": "2026-03-06T00:00:00",
+                            "Quant_Contrato": 19,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SP",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 643.0,
+                            "DT_Cancelamento": "2026-04-06T00:00:00",
+                            "Quant_Contrato": 20,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SP",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 678.4,
+                            "DT_Cancelamento": "2026-04-06T00:00:00",
+                            "Quant_Contrato": 21,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SP",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 713.8,
+                            "DT_Cancelamento": "2026-05-07T00:00:00",
+                            "Quant_Contrato": 22,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SP",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 739.45,
+                            "DT_Cancelamento": "2026-05-07T00:00:00",
+                            "Quant_Contrato": 23,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SP",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 774.85,
+                            "DT_Cancelamento": "2026-06-07T00:00:00",
+                            "Quant_Contrato": 24,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SP",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 810.25,
+                            "DT_Cancelamento": "2026-06-07T00:00:00",
+                            "Quant_Contrato": 25,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SP",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 533.6,
+                            "DT_Cancelamento": "2026-01-04T00:00:00",
+                            "Quant_Contrato": 16,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "MG",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 570.2,
+                            "DT_Cancelamento": "2026-01-04T00:00:00",
+                            "Quant_Contrato": 17,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "MG",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 606.8,
+                            "DT_Cancelamento": "2026-02-04T00:00:00",
+                            "Quant_Contrato": 18,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "MG",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 633.65,
+                            "DT_Cancelamento": "2026-02-04T00:00:00",
+                            "Quant_Contrato": 19,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "MG",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 670.25,
+                            "DT_Cancelamento": "2026-03-07T00:00:00",
+                            "Quant_Contrato": 20,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "MG",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 706.85,
+                            "DT_Cancelamento": "2026-03-07T00:00:00",
+                            "Quant_Contrato": 21,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "MG",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 733.7,
+                            "DT_Cancelamento": "2026-04-07T00:00:00",
+                            "Quant_Contrato": 22,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "MG",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 770.3,
+                            "DT_Cancelamento": "2026-04-07T00:00:00",
+                            "Quant_Contrato": 23,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "MG",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 806.9,
+                            "DT_Cancelamento": "2026-05-08T00:00:00",
+                            "Quant_Contrato": 24,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "MG",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 833.75,
+                            "DT_Cancelamento": "2026-05-08T00:00:00",
+                            "Quant_Contrato": 25,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "MG",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 870.35,
+                            "DT_Cancelamento": "2026-06-08T00:00:00",
+                            "Quant_Contrato": 26,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "MG",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 906.95,
+                            "DT_Cancelamento": "2026-06-08T00:00:00",
+                            "Quant_Contrato": 27,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "MG",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 621.9,
+                            "DT_Cancelamento": "2026-01-05T00:00:00",
+                            "Quant_Contrato": 18,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PR",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 659.7,
+                            "DT_Cancelamento": "2026-01-05T00:00:00",
+                            "Quant_Contrato": 19,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PR",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 697.5,
+                            "DT_Cancelamento": "2026-02-05T00:00:00",
+                            "Quant_Contrato": 20,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PR",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 725.55,
+                            "DT_Cancelamento": "2026-02-05T00:00:00",
+                            "Quant_Contrato": 21,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PR",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 763.35,
+                            "DT_Cancelamento": "2026-03-08T00:00:00",
+                            "Quant_Contrato": 22,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PR",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 801.15,
+                            "DT_Cancelamento": "2026-03-08T00:00:00",
+                            "Quant_Contrato": 23,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PR",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 829.2,
+                            "DT_Cancelamento": "2026-04-08T00:00:00",
+                            "Quant_Contrato": 24,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PR",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 867.0,
+                            "DT_Cancelamento": "2026-04-08T00:00:00",
+                            "Quant_Contrato": 25,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PR",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 904.8,
+                            "DT_Cancelamento": "2026-05-09T00:00:00",
+                            "Quant_Contrato": 26,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PR",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 932.85,
+                            "DT_Cancelamento": "2026-05-09T00:00:00",
+                            "Quant_Contrato": 27,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PR",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 970.65,
+                            "DT_Cancelamento": "2026-06-09T00:00:00",
+                            "Quant_Contrato": 28,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PR",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1008.45,
+                            "DT_Cancelamento": "2026-06-09T00:00:00",
+                            "Quant_Contrato": 29,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PR",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 715.0,
+                            "DT_Cancelamento": "2026-01-06T00:00:00",
+                            "Quant_Contrato": 20,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "BA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 754.0,
+                            "DT_Cancelamento": "2026-01-06T00:00:00",
+                            "Quant_Contrato": 21,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "BA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 793.0,
+                            "DT_Cancelamento": "2026-02-06T00:00:00",
+                            "Quant_Contrato": 22,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "BA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 822.25,
+                            "DT_Cancelamento": "2026-02-06T00:00:00",
+                            "Quant_Contrato": 23,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "BA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 861.25,
+                            "DT_Cancelamento": "2026-03-09T00:00:00",
+                            "Quant_Contrato": 24,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "BA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 900.25,
+                            "DT_Cancelamento": "2026-03-09T00:00:00",
+                            "Quant_Contrato": 25,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "BA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 929.5,
+                            "DT_Cancelamento": "2026-04-09T00:00:00",
+                            "Quant_Contrato": 26,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "BA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 968.5,
+                            "DT_Cancelamento": "2026-04-09T00:00:00",
+                            "Quant_Contrato": 27,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "BA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1007.5,
+                            "DT_Cancelamento": "2026-05-10T00:00:00",
+                            "Quant_Contrato": 28,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "BA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1036.75,
+                            "DT_Cancelamento": "2026-05-10T00:00:00",
+                            "Quant_Contrato": 29,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "BA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1075.75,
+                            "DT_Cancelamento": "2026-06-10T00:00:00",
+                            "Quant_Contrato": 30,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "BA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1114.75,
+                            "DT_Cancelamento": "2026-06-10T00:00:00",
+                            "Quant_Contrato": 31,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "BA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 812.9,
+                            "DT_Cancelamento": "2026-01-07T00:00:00",
+                            "Quant_Contrato": 22,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RS",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 853.1,
+                            "DT_Cancelamento": "2026-01-07T00:00:00",
+                            "Quant_Contrato": 23,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RS",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 893.3,
+                            "DT_Cancelamento": "2026-02-07T00:00:00",
+                            "Quant_Contrato": 24,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RS",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 923.75,
+                            "DT_Cancelamento": "2026-02-07T00:00:00",
+                            "Quant_Contrato": 25,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RS",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 963.95,
+                            "DT_Cancelamento": "2026-03-10T00:00:00",
+                            "Quant_Contrato": 26,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RS",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1004.15,
+                            "DT_Cancelamento": "2026-03-10T00:00:00",
+                            "Quant_Contrato": 27,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RS",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1034.6,
+                            "DT_Cancelamento": "2026-04-10T00:00:00",
+                            "Quant_Contrato": 28,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RS",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1074.8,
+                            "DT_Cancelamento": "2026-04-10T00:00:00",
+                            "Quant_Contrato": 29,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RS",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1115.0,
+                            "DT_Cancelamento": "2026-05-11T00:00:00",
+                            "Quant_Contrato": 30,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RS",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1145.45,
+                            "DT_Cancelamento": "2026-05-11T00:00:00",
+                            "Quant_Contrato": 31,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RS",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1185.65,
+                            "DT_Cancelamento": "2026-06-11T00:00:00",
+                            "Quant_Contrato": 32,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RS",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1225.85,
+                            "DT_Cancelamento": "2026-06-11T00:00:00",
+                            "Quant_Contrato": 33,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RS",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 915.6,
+                            "DT_Cancelamento": "2026-01-08T00:00:00",
+                            "Quant_Contrato": 24,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 957.0,
+                            "DT_Cancelamento": "2026-01-08T00:00:00",
+                            "Quant_Contrato": 25,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PE",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 998.4,
+                            "DT_Cancelamento": "2026-02-08T00:00:00",
+                            "Quant_Contrato": 26,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1030.05,
+                            "DT_Cancelamento": "2026-02-08T00:00:00",
+                            "Quant_Contrato": 27,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PE",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1071.45,
+                            "DT_Cancelamento": "2026-03-11T00:00:00",
+                            "Quant_Contrato": 28,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1112.85,
+                            "DT_Cancelamento": "2026-03-11T00:00:00",
+                            "Quant_Contrato": 29,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PE",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1144.5,
+                            "DT_Cancelamento": "2026-04-11T00:00:00",
+                            "Quant_Contrato": 30,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1185.9,
+                            "DT_Cancelamento": "2026-04-11T00:00:00",
+                            "Quant_Contrato": 31,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PE",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1227.3,
+                            "DT_Cancelamento": "2026-05-12T00:00:00",
+                            "Quant_Contrato": 32,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1258.95,
+                            "DT_Cancelamento": "2026-05-12T00:00:00",
+                            "Quant_Contrato": 33,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PE",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1300.35,
+                            "DT_Cancelamento": "2026-06-12T00:00:00",
+                            "Quant_Contrato": 34,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1341.75,
+                            "DT_Cancelamento": "2026-06-12T00:00:00",
+                            "Quant_Contrato": 35,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PE",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1023.1,
+                            "DT_Cancelamento": "2026-01-09T00:00:00",
+                            "Quant_Contrato": 26,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "GO",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1065.7,
+                            "DT_Cancelamento": "2026-01-09T00:00:00",
+                            "Quant_Contrato": 27,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "GO",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1108.3,
+                            "DT_Cancelamento": "2026-02-09T00:00:00",
+                            "Quant_Contrato": 28,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "GO",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1141.15,
+                            "DT_Cancelamento": "2026-02-09T00:00:00",
+                            "Quant_Contrato": 29,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "GO",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1183.75,
+                            "DT_Cancelamento": "2026-03-12T00:00:00",
+                            "Quant_Contrato": 30,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "GO",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1226.35,
+                            "DT_Cancelamento": "2026-03-12T00:00:00",
+                            "Quant_Contrato": 31,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "GO",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1259.2,
+                            "DT_Cancelamento": "2026-04-12T00:00:00",
+                            "Quant_Contrato": 32,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "GO",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1301.8,
+                            "DT_Cancelamento": "2026-04-12T00:00:00",
+                            "Quant_Contrato": 33,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "GO",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1344.4,
+                            "DT_Cancelamento": "2026-05-13T00:00:00",
+                            "Quant_Contrato": 34,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "GO",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1377.25,
+                            "DT_Cancelamento": "2026-05-13T00:00:00",
+                            "Quant_Contrato": 35,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "GO",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1419.85,
+                            "DT_Cancelamento": "2026-06-13T00:00:00",
+                            "Quant_Contrato": 36,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "GO",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1462.45,
+                            "DT_Cancelamento": "2026-06-13T00:00:00",
+                            "Quant_Contrato": 37,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "GO",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1135.4,
+                            "DT_Cancelamento": "2026-01-10T00:00:00",
+                            "Quant_Contrato": 28,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SC",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1179.2,
+                            "DT_Cancelamento": "2026-01-10T00:00:00",
+                            "Quant_Contrato": 29,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SC",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1223.0,
+                            "DT_Cancelamento": "2026-02-10T00:00:00",
+                            "Quant_Contrato": 30,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SC",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1257.05,
+                            "DT_Cancelamento": "2026-02-10T00:00:00",
+                            "Quant_Contrato": 31,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SC",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1300.85,
+                            "DT_Cancelamento": "2026-03-13T00:00:00",
+                            "Quant_Contrato": 32,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SC",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1344.65,
+                            "DT_Cancelamento": "2026-03-13T00:00:00",
+                            "Quant_Contrato": 33,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SC",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1378.7,
+                            "DT_Cancelamento": "2026-04-13T00:00:00",
+                            "Quant_Contrato": 34,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SC",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1422.5,
+                            "DT_Cancelamento": "2026-04-13T00:00:00",
+                            "Quant_Contrato": 35,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SC",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1466.3,
+                            "DT_Cancelamento": "2026-05-14T00:00:00",
+                            "Quant_Contrato": 36,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SC",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1500.35,
+                            "DT_Cancelamento": "2026-05-14T00:00:00",
+                            "Quant_Contrato": 37,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "SC",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1544.15,
+                            "DT_Cancelamento": "2026-06-14T00:00:00",
+                            "Quant_Contrato": 38,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "SC",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1587.95,
+                            "DT_Cancelamento": "2026-06-14T00:00:00",
+                            "Quant_Contrato": 39,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "SC",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1252.5,
+                            "DT_Cancelamento": "2026-01-11T00:00:00",
+                            "Quant_Contrato": 30,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RJ",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1297.5,
+                            "DT_Cancelamento": "2026-01-11T00:00:00",
+                            "Quant_Contrato": 31,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RJ",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1342.5,
+                            "DT_Cancelamento": "2026-02-11T00:00:00",
+                            "Quant_Contrato": 32,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RJ",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1377.75,
+                            "DT_Cancelamento": "2026-02-11T00:00:00",
+                            "Quant_Contrato": 33,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RJ",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1422.75,
+                            "DT_Cancelamento": "2026-03-14T00:00:00",
+                            "Quant_Contrato": 34,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RJ",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1467.75,
+                            "DT_Cancelamento": "2026-03-14T00:00:00",
+                            "Quant_Contrato": 35,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RJ",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1503.0,
+                            "DT_Cancelamento": "2026-04-14T00:00:00",
+                            "Quant_Contrato": 36,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RJ",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1548.0,
+                            "DT_Cancelamento": "2026-04-14T00:00:00",
+                            "Quant_Contrato": 37,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RJ",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1593.0,
+                            "DT_Cancelamento": "2026-05-15T00:00:00",
+                            "Quant_Contrato": 38,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RJ",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1628.25,
+                            "DT_Cancelamento": "2026-05-15T00:00:00",
+                            "Quant_Contrato": 39,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "RJ",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1673.25,
+                            "DT_Cancelamento": "2026-06-15T00:00:00",
+                            "Quant_Contrato": 40,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "RJ",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1718.25,
+                            "DT_Cancelamento": "2026-06-15T00:00:00",
+                            "Quant_Contrato": 41,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "RJ",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1374.4,
+                            "DT_Cancelamento": "2026-01-12T00:00:00",
+                            "Quant_Contrato": 32,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1420.6,
+                            "DT_Cancelamento": "2026-01-12T00:00:00",
+                            "Quant_Contrato": 33,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PA",
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1466.8,
+                            "DT_Cancelamento": "2026-02-12T00:00:00",
+                            "Quant_Contrato": 34,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1503.25,
+                            "DT_Cancelamento": "2026-02-12T00:00:00",
+                            "Quant_Contrato": 35,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PA",
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1549.45,
+                            "DT_Cancelamento": "2026-03-15T00:00:00",
+                            "Quant_Contrato": 36,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1595.65,
+                            "DT_Cancelamento": "2026-03-15T00:00:00",
+                            "Quant_Contrato": 37,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PA",
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1632.1,
+                            "DT_Cancelamento": "2026-04-15T00:00:00",
+                            "Quant_Contrato": 38,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1678.3,
+                            "DT_Cancelamento": "2026-04-15T00:00:00",
+                            "Quant_Contrato": 39,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PA",
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1724.5,
+                            "DT_Cancelamento": "2026-05-16T00:00:00",
+                            "Quant_Contrato": 40,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa física",
+                            "Valor": 1760.95,
+                            "DT_Cancelamento": "2026-05-16T00:00:00",
+                            "Quant_Contrato": 41,
+                            "Motivo_Tipo": "Mudança de endereço",
+                            "UF": "PA",
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "Valor": 1807.15,
+                            "DT_Cancelamento": "2026-06-16T00:00:00",
+                            "Quant_Contrato": 42,
+                            "Motivo_Tipo": "Solicitação do cliente",
+                            "UF": "PA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Tipo_Pessoa": "Não informado",
+                            "Valor": 1853.35,
+                            "DT_Cancelamento": "2026-06-16T00:00:00",
+                            "Quant_Contrato": 43,
+                            "Motivo_Tipo": "Encerramento de atividade",
+                            "UF": "PA",
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

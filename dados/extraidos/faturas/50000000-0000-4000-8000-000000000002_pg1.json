@@ -1,0 +1,180 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "Faturas[DT_Vencimento]": "2026-01-03T00:00:00",
+                            "Faturas[Valor_Fatura]": 450.1,
+                            "Faturas[Saldo]": 450.1,
+                            "Faturas[Situacao]": "Em aberto",
+                            "Faturas[Tipo_Pessoa]": "Pessoa física",
+                            "Faturas[Quant_Fatura]": 14,
+                            "Faturas[Status]": "Em aberto",
+                            "Faturas[FPD]": null,
+                            "Faturas[Mes]": 1,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 1,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-01-03T00:00:00",
+                            "Faturas[Valor_Fatura]": 485.5,
+                            "Faturas[Saldo]": 242.75,
+                            "Faturas[Situacao]": "Parcial",
+                            "Faturas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Faturas[Quant_Fatura]": 15,
+                            "Faturas[Status]": "Parcial",
+                            "Faturas[FPD]": "Sim",
+                            "Faturas[Mes]": 1,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 1,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-02-03T00:00:00",
+                            "Faturas[Valor_Fatura]": 520.9,
+                            "Faturas[Saldo]": 0.0,
+                            "Faturas[Situacao]": "Quitada",
+                            "Faturas[Tipo_Pessoa]": "Não informado",
+                            "Faturas[Quant_Fatura]": 16,
+                            "Faturas[Status]": "Recebida",
+                            "Faturas[FPD]": null,
+                            "Faturas[Mes]": null,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 3,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-02-03T00:00:00",
+                            "Faturas[Valor_Fatura]": 546.55,
+                            "Faturas[Saldo]": 546.55,
+                            "Faturas[Situacao]": "Em aberto",
+                            "Faturas[Tipo_Pessoa]": "Pessoa física",
+                            "Faturas[Quant_Fatura]": 17,
+                            "Faturas[Status]": "Em aberto",
+                            "Faturas[FPD]": "Não",
+                            "Faturas[Mes]": null,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 3,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-03-06T00:00:00",
+                            "Faturas[Valor_Fatura]": 581.95,
+                            "Faturas[Saldo]": 290.98,
+                            "Faturas[Situacao]": "Parcial",
+                            "Faturas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Faturas[Quant_Fatura]": 18,
+                            "Faturas[Status]": "Parcial",
+                            "Faturas[FPD]": null,
+                            "Faturas[Mes]": 3,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 5,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-03-06T00:00:00",
+                            "Faturas[Valor_Fatura]": 617.35,
+                            "Faturas[Saldo]": 0.0,
+                            "Faturas[Situacao]": "Quitada",
+                            "Faturas[Tipo_Pessoa]": "Não informado",
+                            "Faturas[Quant_Fatura]": 19,
+                            "Faturas[Status]": "Recebida",
+                            "Faturas[FPD]": "Não",
+                            "Faturas[Mes]": 3,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 5,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-04-06T00:00:00",
+                            "Faturas[Valor_Fatura]": 643.0,
+                            "Faturas[Saldo]": 643.0,
+                            "Faturas[Situacao]": "Em aberto",
+                            "Faturas[Tipo_Pessoa]": "Pessoa física",
+                            "Faturas[Quant_Fatura]": 20,
+                            "Faturas[Status]": "Em aberto",
+                            "Faturas[FPD]": null,
+                            "Faturas[Mes]": null,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 7,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-04-06T00:00:00",
+                            "Faturas[Valor_Fatura]": 678.4,
+                            "Faturas[Saldo]": 339.2,
+                            "Faturas[Situacao]": "Parcial",
+                            "Faturas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Faturas[Quant_Fatura]": 21,
+                            "Faturas[Status]": "Parcial",
+                            "Faturas[FPD]": "Sim",
+                            "Faturas[Mes]": null,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 7,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-05-07T00:00:00",
+                            "Faturas[Valor_Fatura]": 713.8,
+                            "Faturas[Saldo]": 0.0,
+                            "Faturas[Situacao]": "Quitada",
+                            "Faturas[Tipo_Pessoa]": "Não informado",
+                            "Faturas[Quant_Fatura]": 22,
+                            "Faturas[Status]": "Recebida",
+                            "Faturas[FPD]": null,
+                            "Faturas[Mes]": 5,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 9,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-05-07T00:00:00",
+                            "Faturas[Valor_Fatura]": 739.45,
+                            "Faturas[Saldo]": 739.45,
+                            "Faturas[Situacao]": "Em aberto",
+                            "Faturas[Tipo_Pessoa]": "Pessoa física",
+                            "Faturas[Quant_Fatura]": 23,
+                            "Faturas[Status]": "Em aberto",
+                            "Faturas[FPD]": "Não",
+                            "Faturas[Mes]": 5,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 9,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-06-07T00:00:00",
+                            "Faturas[Valor_Fatura]": 774.85,
+                            "Faturas[Saldo]": 387.43,
+                            "Faturas[Situacao]": "Parcial",
+                            "Faturas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Faturas[Quant_Fatura]": 24,
+                            "Faturas[Status]": "Parcial",
+                            "Faturas[FPD]": null,
+                            "Faturas[Mes]": null,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 11,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "Faturas[DT_Vencimento]": "2026-06-07T00:00:00",
+                            "Faturas[Valor_Fatura]": 810.25,
+                            "Faturas[Saldo]": 0.0,
+                            "Faturas[Situacao]": "Quitada",
+                            "Faturas[Tipo_Pessoa]": "Não informado",
+                            "Faturas[Quant_Fatura]": 25,
+                            "Faturas[Status]": "Recebida",
+                            "Faturas[FPD]": "Não",
+                            "Faturas[Mes]": null,
+                            "Faturas[UF]": "SP",
+                            "Faturas[RowNumber]": 11,
+                            "Faturas[ID_business]": "50000000-0000-4000-8000-000000000002"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1200 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "DT_Emissao": "2026-01-02T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "CE",
+                            "Vlr_Liquido": 352.83,
+                            "Quant_NF": 12,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-02T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "CE",
+                            "Vlr_Liquido": 385.32,
+                            "Quant_NF": 13,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-02T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "CE",
+                            "Vlr_Liquido": 417.81,
+                            "Quant_NF": 14,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-02T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "CE",
+                            "Vlr_Liquido": 441.04,
+                            "Quant_NF": 15,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-05T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "CE",
+                            "Vlr_Liquido": 473.53,
+                            "Quant_NF": 16,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-05T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "CE",
+                            "Vlr_Liquido": 506.02,
+                            "Quant_NF": 17,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-05T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "CE",
+                            "Vlr_Liquido": 529.25,
+                            "Quant_NF": 18,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-05T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "CE",
+                            "Vlr_Liquido": 561.73,
+                            "Quant_NF": 19,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-06T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "CE",
+                            "Vlr_Liquido": 594.23,
+                            "Quant_NF": 20,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "CE",
+                            "Vlr_Liquido": 617.45,
+                            "Quant_NF": 21,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "CE",
+                            "Vlr_Liquido": 649.94,
+                            "Quant_NF": 22,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-06T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "CE",
+                            "Vlr_Liquido": 682.43,
+                            "Quant_NF": 23,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000001"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-03T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SP",
+                            "Vlr_Liquido": 427.6,
+                            "Quant_NF": 14,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-03T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SP",
+                            "Vlr_Liquido": 461.22,
+                            "Quant_NF": 15,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-03T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SP",
+                            "Vlr_Liquido": 494.85,
+                            "Quant_NF": 16,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-03T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SP",
+                            "Vlr_Liquido": 519.22,
+                            "Quant_NF": 17,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SP",
+                            "Vlr_Liquido": 552.85,
+                            "Quant_NF": 18,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-06T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SP",
+                            "Vlr_Liquido": 586.48,
+                            "Quant_NF": 19,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SP",
+                            "Vlr_Liquido": 610.85,
+                            "Quant_NF": 20,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SP",
+                            "Vlr_Liquido": 644.48,
+                            "Quant_NF": 21,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-07T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SP",
+                            "Vlr_Liquido": 678.11,
+                            "Quant_NF": 22,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SP",
+                            "Vlr_Liquido": 702.48,
+                            "Quant_NF": 23,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SP",
+                            "Vlr_Liquido": 736.11,
+                            "Quant_NF": 24,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-07T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SP",
+                            "Vlr_Liquido": 769.74,
+                            "Quant_NF": 25,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000002"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-04T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "MG",
+                            "Vlr_Liquido": 506.92,
+                            "Quant_NF": 16,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-04T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "MG",
+                            "Vlr_Liquido": 541.69,
+                            "Quant_NF": 17,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-04T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "MG",
+                            "Vlr_Liquido": 576.46,
+                            "Quant_NF": 18,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-04T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "MG",
+                            "Vlr_Liquido": 601.97,
+                            "Quant_NF": 19,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "MG",
+                            "Vlr_Liquido": 636.74,
+                            "Quant_NF": 20,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-07T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "MG",
+                            "Vlr_Liquido": 671.51,
+                            "Quant_NF": 21,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "MG",
+                            "Vlr_Liquido": 697.01,
+                            "Quant_NF": 22,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "MG",
+                            "Vlr_Liquido": 731.78,
+                            "Quant_NF": 23,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-08T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "MG",
+                            "Vlr_Liquido": 766.55,
+                            "Quant_NF": 24,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "MG",
+                            "Vlr_Liquido": 792.06,
+                            "Quant_NF": 25,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "MG",
+                            "Vlr_Liquido": 826.83,
+                            "Quant_NF": 26,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-08T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "MG",
+                            "Vlr_Liquido": 861.6,
+                            "Quant_NF": 27,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000003"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-05T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PR",
+                            "Vlr_Liquido": 590.8,
+                            "Quant_NF": 18,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-05T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PR",
+                            "Vlr_Liquido": 626.72,
+                            "Quant_NF": 19,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-05T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PR",
+                            "Vlr_Liquido": 662.62,
+                            "Quant_NF": 20,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-05T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PR",
+                            "Vlr_Liquido": 689.27,
+                            "Quant_NF": 21,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PR",
+                            "Vlr_Liquido": 725.18,
+                            "Quant_NF": 22,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-08T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PR",
+                            "Vlr_Liquido": 761.09,
+                            "Quant_NF": 23,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PR",
+                            "Vlr_Liquido": 787.74,
+                            "Quant_NF": 24,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PR",
+                            "Vlr_Liquido": 823.65,
+                            "Quant_NF": 25,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-09T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PR",
+                            "Vlr_Liquido": 859.56,
+                            "Quant_NF": 26,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PR",
+                            "Vlr_Liquido": 886.21,
+                            "Quant_NF": 27,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PR",
+                            "Vlr_Liquido": 922.12,
+                            "Quant_NF": 28,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-09T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PR",
+                            "Vlr_Liquido": 958.03,
+                            "Quant_NF": 29,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000004"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "BA",
+                            "Vlr_Liquido": 679.25,
+                            "Quant_NF": 20,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "BA",
+                            "Vlr_Liquido": 716.3,
+                            "Quant_NF": 21,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-06T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "BA",
+                            "Vlr_Liquido": 753.35,
+                            "Quant_NF": 22,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-06T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "BA",
+                            "Vlr_Liquido": 781.14,
+                            "Quant_NF": 23,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "BA",
+                            "Vlr_Liquido": 818.19,
+                            "Quant_NF": 24,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-09T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "BA",
+                            "Vlr_Liquido": 855.24,
+                            "Quant_NF": 25,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "BA",
+                            "Vlr_Liquido": 883.02,
+                            "Quant_NF": 26,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "BA",
+                            "Vlr_Liquido": 920.07,
+                            "Quant_NF": 27,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-10T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "BA",
+                            "Vlr_Liquido": 957.12,
+                            "Quant_NF": 28,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "BA",
+                            "Vlr_Liquido": 984.91,
+                            "Quant_NF": 29,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "BA",
+                            "Vlr_Liquido": 1021.96,
+                            "Quant_NF": 30,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-10T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "BA",
+                            "Vlr_Liquido": 1059.01,
+                            "Quant_NF": 31,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000005"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RS",
+                            "Vlr_Liquido": 772.25,
+                            "Quant_NF": 22,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RS",
+                            "Vlr_Liquido": 810.44,
+                            "Quant_NF": 23,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-07T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RS",
+                            "Vlr_Liquido": 848.63,
+                            "Quant_NF": 24,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-07T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RS",
+                            "Vlr_Liquido": 877.56,
+                            "Quant_NF": 25,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RS",
+                            "Vlr_Liquido": 915.75,
+                            "Quant_NF": 26,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-10T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RS",
+                            "Vlr_Liquido": 953.94,
+                            "Quant_NF": 27,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RS",
+                            "Vlr_Liquido": 982.87,
+                            "Quant_NF": 28,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RS",
+                            "Vlr_Liquido": 1021.06,
+                            "Quant_NF": 29,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-11T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RS",
+                            "Vlr_Liquido": 1059.25,
+                            "Quant_NF": 30,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RS",
+                            "Vlr_Liquido": 1088.18,
+                            "Quant_NF": 31,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RS",
+                            "Vlr_Liquido": 1126.37,
+                            "Quant_NF": 32,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-11T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RS",
+                            "Vlr_Liquido": 1164.56,
+                            "Quant_NF": 33,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PE",
+                            "Vlr_Liquido": 869.82,
+                            "Quant_NF": 24,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PE",
+                            "Vlr_Liquido": 909.15,
+                            "Quant_NF": 25,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-08T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PE",
+                            "Vlr_Liquido": 948.48,
+                            "Quant_NF": 26,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-08T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PE",
+                            "Vlr_Liquido": 978.55,
+                            "Quant_NF": 27,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1017.88,
+                            "Quant_NF": 28,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-11T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1057.21,
+                            "Quant_NF": 29,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1087.27,
+                            "Quant_NF": 30,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1126.61,
+                            "Quant_NF": 31,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-12T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1165.93,
+                            "Quant_NF": 32,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1196.0,
+                            "Quant_NF": 33,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1235.33,
+                            "Quant_NF": 34,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-12T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PE",
+                            "Vlr_Liquido": 1274.66,
+                            "Quant_NF": 35,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000007"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "GO",
+                            "Vlr_Liquido": 971.94,
+                            "Quant_NF": 26,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1012.41,
+                            "Quant_NF": 27,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-09T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1052.88,
+                            "Quant_NF": 28,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-09T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1084.09,
+                            "Quant_NF": 29,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1124.56,
+                            "Quant_NF": 30,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-12T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1165.03,
+                            "Quant_NF": 31,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1196.24,
+                            "Quant_NF": 32,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1236.71,
+                            "Quant_NF": 33,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-13T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1277.18,
+                            "Quant_NF": 34,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-13T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1308.39,
+                            "Quant_NF": 35,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-13T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1348.86,
+                            "Quant_NF": 36,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-13T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "GO",
+                            "Vlr_Liquido": 1389.33,
+                            "Quant_NF": 37,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000008"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1078.63,
+                            "Quant_NF": 28,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1120.24,
+                            "Quant_NF": 29,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-10T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1161.85,
+                            "Quant_NF": 30,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-10T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1194.2,
+                            "Quant_NF": 31,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-13T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1235.81,
+                            "Quant_NF": 32,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-13T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1277.42,
+                            "Quant_NF": 33,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-13T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1309.76,
+                            "Quant_NF": 34,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-13T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1351.38,
+                            "Quant_NF": 35,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-14T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1392.98,
+                            "Quant_NF": 36,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-14T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1425.33,
+                            "Quant_NF": 37,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-14T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1466.94,
+                            "Quant_NF": 38,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-14T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "SC",
+                            "Vlr_Liquido": 1508.55,
+                            "Quant_NF": 39,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000009"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1189.88,
+                            "Quant_NF": 30,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1232.62,
+                            "Quant_NF": 31,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-11T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1275.38,
+                            "Quant_NF": 32,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-11T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1308.86,
+                            "Quant_NF": 33,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-14T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1351.61,
+                            "Quant_NF": 34,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-14T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1394.36,
+                            "Quant_NF": 35,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-14T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1427.85,
+                            "Quant_NF": 36,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-14T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1470.6,
+                            "Quant_NF": 37,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-15T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1513.35,
+                            "Quant_NF": 38,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-15T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1546.84,
+                            "Quant_NF": 39,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-15T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1589.59,
+                            "Quant_NF": 40,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-15T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "RJ",
+                            "Vlr_Liquido": 1632.34,
+                            "Quant_NF": 41,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000010"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1305.68,
+                            "Quant_NF": 32,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-01-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1349.57,
+                            "Quant_NF": 33,
+                            "RowNumber": 1,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-12T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1393.46,
+                            "Quant_NF": 34,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-02-12T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1428.09,
+                            "Quant_NF": 35,
+                            "RowNumber": 3,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-15T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1471.98,
+                            "Quant_NF": 36,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-03-15T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1515.87,
+                            "Quant_NF": 37,
+                            "RowNumber": 5,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-15T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1550.49,
+                            "Quant_NF": 38,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-04-15T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1594.38,
+                            "Quant_NF": 39,
+                            "RowNumber": 7,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-16T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1638.27,
+                            "Quant_NF": 40,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-05-16T00:00:00",
+                            "Tipo_Pessoa": "Pessoa física",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1672.9,
+                            "Quant_NF": 41,
+                            "RowNumber": 9,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-16T00:00:00",
+                            "Tipo_Pessoa": "Pessoa jurídica",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1716.79,
+                            "Quant_NF": 42,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "DT_Emissao": "2026-06-16T00:00:00",
+                            "Tipo_Pessoa": "Não informado",
+                            "UF": "PA",
+                            "Vlr_Liquido": 1760.68,
+                            "Quant_NF": 43,
+                            "RowNumber": 11,
+                            "ID_business": "50000000-0000-4000-8000-000000000011"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

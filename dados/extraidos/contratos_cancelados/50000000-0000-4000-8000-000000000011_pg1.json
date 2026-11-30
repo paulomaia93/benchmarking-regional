@@ -1,0 +1,132 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa física",
+                            "Cancelados[Valor]": 1374.4,
+                            "Cancelados[DT_Cancelamento]": "2026-01-12T00:00:00",
+                            "Cancelados[Quant_Contrato]": 32,
+                            "Cancelados[Motivo_Tipo]": "Mudança de endereço",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 1,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Cancelados[Valor]": 1420.6,
+                            "Cancelados[DT_Cancelamento]": "2026-01-12T00:00:00",
+                            "Cancelados[Quant_Contrato]": 33,
+                            "Cancelados[Motivo_Tipo]": "Solicitação do cliente",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 1,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Não informado",
+                            "Cancelados[Valor]": 1466.8,
+                            "Cancelados[DT_Cancelamento]": "2026-02-12T00:00:00",
+                            "Cancelados[Quant_Contrato]": 34,
+                            "Cancelados[Motivo_Tipo]": "Encerramento de atividade",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 3,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa física",
+                            "Cancelados[Valor]": 1503.25,
+                            "Cancelados[DT_Cancelamento]": "2026-02-12T00:00:00",
+                            "Cancelados[Quant_Contrato]": 35,
+                            "Cancelados[Motivo_Tipo]": "Mudança de endereço",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 3,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Cancelados[Valor]": 1549.45,
+                            "Cancelados[DT_Cancelamento]": "2026-03-15T00:00:00",
+                            "Cancelados[Quant_Contrato]": 36,
+                            "Cancelados[Motivo_Tipo]": "Solicitação do cliente",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 5,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Não informado",
+                            "Cancelados[Valor]": 1595.65,
+                            "Cancelados[DT_Cancelamento]": "2026-03-15T00:00:00",
+                            "Cancelados[Quant_Contrato]": 37,
+                            "Cancelados[Motivo_Tipo]": "Encerramento de atividade",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 5,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa física",
+                            "Cancelados[Valor]": 1632.1,
+                            "Cancelados[DT_Cancelamento]": "2026-04-15T00:00:00",
+                            "Cancelados[Quant_Contrato]": 38,
+                            "Cancelados[Motivo_Tipo]": "Mudança de endereço",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 7,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Cancelados[Valor]": 1678.3,
+                            "Cancelados[DT_Cancelamento]": "2026-04-15T00:00:00",
+                            "Cancelados[Quant_Contrato]": 39,
+                            "Cancelados[Motivo_Tipo]": "Solicitação do cliente",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 7,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Não informado",
+                            "Cancelados[Valor]": 1724.5,
+                            "Cancelados[DT_Cancelamento]": "2026-05-16T00:00:00",
+                            "Cancelados[Quant_Contrato]": 40,
+                            "Cancelados[Motivo_Tipo]": "Encerramento de atividade",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 9,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa física",
+                            "Cancelados[Valor]": 1760.95,
+                            "Cancelados[DT_Cancelamento]": "2026-05-16T00:00:00",
+                            "Cancelados[Quant_Contrato]": 41,
+                            "Cancelados[Motivo_Tipo]": "Mudança de endereço",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 9,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Pessoa jurídica",
+                            "Cancelados[Valor]": 1807.15,
+                            "Cancelados[DT_Cancelamento]": "2026-06-16T00:00:00",
+                            "Cancelados[Quant_Contrato]": 42,
+                            "Cancelados[Motivo_Tipo]": "Solicitação do cliente",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 11,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        },
+                        {
+                            "Cancelados[Tipo_Pessoa]": "Não informado",
+                            "Cancelados[Valor]": 1853.35,
+                            "Cancelados[DT_Cancelamento]": "2026-06-16T00:00:00",
+                            "Cancelados[Quant_Contrato]": 43,
+                            "Cancelados[Motivo_Tipo]": "Encerramento de atividade",
+                            "Cancelados[UF]": "PA",
+                            "Cancelados[RowNumber]": 11,
+                            "Cancelados[ID_business]": "50000000-0000-4000-8000-000000000011"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

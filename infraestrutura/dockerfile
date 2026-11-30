@@ -1,0 +1,21 @@
+# Imagem-base enxuta com Python 3.13 para executar os scripts do projeto.
+FROM python:3.13-slim
+
+# Define a pasta de trabalho dentro do contêiner.
+WORKDIR /app
+
+# Copia primeiro as dependências para aproveitar o cache das camadas do Docker.
+COPY configuracoes/requirements.txt ./configuracoes/requirements.txt
+
+# Instala as bibliotecas necessárias para a integração e o processamento.
+RUN pip install --no-cache-dir -r configuracoes/requirements.txt
+
+# Copia todo o contexto de build para /app; arquivos que não devem ir à imagem
+# precisam ser excluídos do contexto por um arquivo .dockerignore.
+COPY . .
+
+# Define o fuso horário usado pelo processo dentro do contêiner.
+RUN ln -snf /usr/share/zoneinfo/America/Sao_Paulo /etc/localtime && echo "America/Sao_Paulo" > /etc/timezone
+
+# Inicia o processamento principal quando o contêiner é executado.
+CMD ["python", "scripts/main.py"]

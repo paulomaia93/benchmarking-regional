@@ -1,0 +1,120 @@
+{
+    "results": [
+        {
+            "tables": [
+                {
+                    "rows": [
+                        {
+                            "NegGanhas[Vlr_Servico]": 812.9,
+                            "NegGanhas[DT_Status_Date]": "2026-01-07T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa física",
+                            "NegGanhas[Quant_Negociacao]": 22,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 1,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 853.1,
+                            "NegGanhas[DT_Status_Date]": "2026-01-07T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NegGanhas[Quant_Negociacao]": 23,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 1,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 893.3,
+                            "NegGanhas[DT_Status_Date]": "2026-02-07T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Não informado",
+                            "NegGanhas[Quant_Negociacao]": 24,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 3,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 923.75,
+                            "NegGanhas[DT_Status_Date]": "2026-02-07T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa física",
+                            "NegGanhas[Quant_Negociacao]": 25,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 3,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 963.95,
+                            "NegGanhas[DT_Status_Date]": "2026-03-10T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NegGanhas[Quant_Negociacao]": 26,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 5,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1004.15,
+                            "NegGanhas[DT_Status_Date]": "2026-03-10T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Não informado",
+                            "NegGanhas[Quant_Negociacao]": 27,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 5,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1034.6,
+                            "NegGanhas[DT_Status_Date]": "2026-04-10T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa física",
+                            "NegGanhas[Quant_Negociacao]": 28,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 7,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1074.8,
+                            "NegGanhas[DT_Status_Date]": "2026-04-10T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NegGanhas[Quant_Negociacao]": 29,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 7,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1115.0,
+                            "NegGanhas[DT_Status_Date]": "2026-05-11T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Não informado",
+                            "NegGanhas[Quant_Negociacao]": 30,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 9,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1145.45,
+                            "NegGanhas[DT_Status_Date]": "2026-05-11T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa física",
+                            "NegGanhas[Quant_Negociacao]": 31,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 9,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1185.65,
+                            "NegGanhas[DT_Status_Date]": "2026-06-11T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Pessoa jurídica",
+                            "NegGanhas[Quant_Negociacao]": 32,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 11,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        },
+                        {
+                            "NegGanhas[Vlr_Servico]": 1225.85,
+                            "NegGanhas[DT_Status_Date]": "2026-06-11T00:00:00",
+                            "NegGanhas[Tipo_Pessoa]": "Não informado",
+                            "NegGanhas[Quant_Negociacao]": 33,
+                            "NegGanhas[UF]": "RS",
+                            "NegGanhas[RowNumber]": 11,
+                            "NegGanhas[ID_business]": "50000000-0000-4000-8000-000000000006"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
